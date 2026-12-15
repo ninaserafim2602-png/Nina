@@ -1,0 +1,6 @@
+{
+  "name": "Nina Serafim — Teddy Voice Concierge",
+  "description": "Multilingual Gemini 4 Live executive voice assistant Teddy for Nina Serafim, Business Engineer.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

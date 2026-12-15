@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: "Cormorant Garamond", Georgia, serif;
+    --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #FAF7F2;
+    color: #1A1816;
+  }
+
+  h1, h2, .font-editorial {
+    font-family: var(--font-serif);
+  }
+
+  .font-mono-tabular {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom subtle scrollbar for transcript & CV preview */
+.cream-scroll::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+.cream-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.cream-scroll::-webkit-scrollbar-thumb {
+  background: rgba(26, 24, 22, 0.14);
+  border-radius: 9999px;
+}
+.cream-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(26, 24, 22, 0.25);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
